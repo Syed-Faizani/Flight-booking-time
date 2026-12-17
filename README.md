@@ -64,4 +64,4 @@ The processing runs on the computer that runs the script. The cloud stores the f
 
 ## AI use
 
-Code and documentation in this repository were drafted with an AI assistant. The team is responsible for reviewing and testing them.
+Code and documentation in this repository were drafted with an AI assistant. I am responsible for reviewing and testing them.
