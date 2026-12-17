@@ -1,0 +1,6 @@
+duckdb>=1.2
+pandas>=2.2
+scikit-learn>=1.4
+streamlit>=1.40
+plotly>=5.20
+boto3
